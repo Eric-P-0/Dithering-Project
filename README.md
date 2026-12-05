@@ -6,6 +6,9 @@ This is a image processing app to study the Floyd-steinberg algorithm. This algo
 # Examples
 <p align="center">
 <img src="TestImages/GreenHill" alt="Original Green Hill Image from 'Monster Hunter' " width="400" >
+</p>
+
+<p align="center">
 <img src="TestImages/gxg.png" alt="Altered dithered image" width="400">
 <img src="TestImages/grey_dithered_gxg.png" alt="Altered greyscale image" width="400">
 </p>
